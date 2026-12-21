@@ -24,3 +24,23 @@ a {
   border-radius: 50%;
   border: 3px solid #38bdf8;
 }
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.photo {
+  display: block;
+  margin: 0 auto;
+}
+section {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 24px auto;
+  max-width: 800px;
+}
+
+section h2 {
+  margin-top: 0;
+}
