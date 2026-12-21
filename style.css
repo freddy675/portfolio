@@ -17,3 +17,10 @@ h2 {
 a {
   color: #38bdf8;
 }
+.photo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+}
